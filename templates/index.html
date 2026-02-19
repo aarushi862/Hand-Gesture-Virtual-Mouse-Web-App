@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand Gesture Virtual Mouse</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Virtual Mouse AI</h1>
+            <p>Control your computer with hand gestures.</p>
+        </header>
+
+        <main>
+            <div class="video-container">
+                <div class="live-indicator">● Live</div>
+                <img src="{{ url_for('video_feed') }}" alt="Live Video Feed">
+                <div class="overlay-controls">
+                    <div class="instruction">
+                        <span class="icon">👆</span>
+                        <span>Point to Move</span>
+                    </div>
+                    <div class="instruction">
+                        <span class="icon">👌</span>
+                        <span>Pinch to Click</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls-panel">
+                <div class="status-card">
+                    <h3>System Status</h3>
+                    <div class="status-item">
+                        <span>Camera</span>
+                        <span class="active">Active</span>
+                    </div>
+                    <div class="status-item">
+                        <span>Tracking</span>
+                        <span class="active">Running</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
